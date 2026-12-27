@@ -1,0 +1,13 @@
+{
+  "name": "profil",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"src/**/*.test.ts\"",
+    "generer": "node src/generer.ts",
+    "moteur": "node src/releve-local.ts"
+  }
+}
