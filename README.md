@@ -12,12 +12,24 @@ Vous cherchez : [une application métier](#applications-métier) · [du C++ et d
 </picture>
 
 <!-- releve:trace -->
+303 jours de code depuis septembre 2024, 1 770 commits. Relevé du 28 décembre 2026.
 <!-- /releve:trace -->
 
 <details>
 <summary>Lire le tracé en chiffres</summary>
 
 <!-- releve:chiffres -->
+| Projet | Jours | Commits |
+|---|---:|---:|
+| Outils | 9 | 568 |
+| Scoring de crédit | 28 | 533 |
+| Moteur de marché | 226 | 494 |
+| École 42 | 41 | 94 |
+| HyperTracker | 4 | 47 |
+| Lootely | 19 | 34 |
+
+Journée la plus chargée : 27 décembre 2026, 340 commits.
+Depuis le 23 décembre 2026, le relevé compte les commits de la branche principale de chaque dépôt, hors commits de fusion.
 <!-- /releve:chiffres -->
 
 </details>
@@ -26,6 +38,7 @@ La plupart de mes dépôts sont privés : le code appartient à des clients ou n
 
 **En ce moment.**
 <!-- releve:moment -->
+23 jours de code sur les 30 derniers. Projets les plus actifs : Outils, Scoring de crédit.
 <!-- /releve:moment -->
 
 ## Applications métier
@@ -97,6 +110,7 @@ Dans l’application de scoring, la lecture des relevés de compte suit ce princ
 42 est une école sans cours ni professeurs : on apprend en construisant, et chaque projet se défend devant d’autres étudiants qui lisent le code. J’y suis entré en mai 2023, j’ai terminé le tronc commun en avril 2026 et je poursuis en data. Niveau 11,20.
 
 <!-- releve:bilan42 -->
+31 projets et examens validés, dont 9 au-dessus de 100.
 <!-- /releve:bilan42 -->
 
 <picture>
@@ -108,6 +122,39 @@ Dans l’application de scoring, la lecture des relevés de compte suit ce princ
 <summary>Tous les projets et leurs notes</summary>
 
 <!-- releve:notes42 -->
+| Date | Projet | Note sur 125 |
+|---|---|---:|
+| 20 mai 2023 | [Libft](https://github.com/SG-0205/libft) | 125 |
+| 1er août 2023 | [ft_printf](https://github.com/SG-0205/ft_printf) | 100 |
+| 3 octobre 2023 | get_next_line | 125 |
+| 21 décembre 2023 | Born2beroot | 125 |
+| 4 janvier 2024 | [push_swap](https://github.com/SG-0205/push_swap) | 92 |
+| 20 mars 2024 | [minitalk](https://github.com/SG-0205/minitalk) | 106 |
+| 4 avril 2024 | Exam Rank 02 | 100 |
+| 29 avril 2024 | [fract-ol](https://github.com/SG-0205/fractol) | 115 |
+| 22 août 2024 | Exam Rank 03 | 100 |
+| 25 octobre 2024 | [Philosophers](https://github.com/SG-0205/Philosophers) | 100 |
+| 25 octobre 2024 | [minishell](https://github.com/SG-0205/minishell) | 101 |
+| 29 janvier 2025 | [cub3d](https://github.com/SG-0205/cub3d) | 105 |
+| 1er mai 2025 | [CPP Module 00](https://github.com/SG-0205/CPP-42) | 100 |
+| 7 mai 2025 | Exam Rank 04 | 100 |
+| 12 mai 2025 | [CPP Module 01](https://github.com/SG-0205/CPP-42) | 100 |
+| 13 mai 2025 | [CPP Module 02](https://github.com/SG-0205/CPP-42) | 80 |
+| 14 mai 2025 | [CPP Module 03](https://github.com/SG-0205/CPP-42) | 100 |
+| 15 mai 2025 | [CPP Module 04](https://github.com/SG-0205/CPP-42) | 100 |
+| 20 mai 2025 | NetPractice | 100 |
+| 11 septembre 2025 | [CPP Module 05](https://github.com/SG-0205/CPP-42) | 100 |
+| 13 octobre 2025 | [CPP Module 06](https://github.com/SG-0205/CPP-42) | 100 |
+| 14 octobre 2025 | Exam Rank 05 | 100 |
+| 16 octobre 2025 | [CPP Module 07](https://github.com/SG-0205/CPP-42) | 100 |
+| 17 octobre 2025 | [CPP Module 08](https://github.com/SG-0205/CPP-42) | 100 |
+| 17 octobre 2025 | [CPP Module 09](https://github.com/SG-0205/CPP-42) | 100 |
+| 26 novembre 2025 | [Inception](https://github.com/SG-0205/inception_42) | 100 |
+| 4 janvier 2026 | [ft_irc](https://github.com/SG-0205/ft_irc) | 100 |
+| 27 janvier 2026 | Exam Rank 06 | 100 |
+| 15 avril 2026 | ft_resume | 100 |
+| 15 avril 2026 | ft_transcendence | 115 |
+| 10 décembre 2026 | ft_linear_regression | 121 |
 <!-- /releve:notes42 -->
 
 </details>
