@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
 <title>Tracé d’activité : un trait par jour de code</title>
 <style>
-text{font-size:13px;fill:#4A5490}
+text{font-size:16px;fill:#4A5490}
 .c0{fill:#2B8A3E}
 .c1{fill:#C48A14}
 .c2{fill:#17216B}
@@ -424,15 +424,15 @@ text{font-size:13px;fill:#4A5490}
 </g>
 <path d="M24 232h1152" stroke="#17216B" stroke-width="1.5"/>
 <path d="M63.4 232v5M105.51 232v5M146.26 232v5M188.38 232v12M230.49 232v5M268.53 232v5M310.64 232v5M351.4 232v5M393.51 232v5M434.26 232v5M476.38 232v5M518.49 232v5M559.25 232v5M601.36 232v5M642.11 232v5M684.23 232v12M726.34 232v5M764.38 232v5M806.49 232v5M847.25 232v5M889.36 232v5M930.11 232v5M972.23 232v5M1014.34 232v5M1055.09 232v5M1097.21 232v5M1137.96 232v5" stroke="#17216B" fill="none"/>
-<text x="193.38" y="254">2025</text>
-<text x="689.23" y="254">2026</text>
-<text class="fin" x="1176" y="254" text-anchor="end">28 déc. 2026</text>
+<text x="193.38" y="256">2025</text>
+<text x="689.23" y="256">2026</text>
+<text class="fin" x="1176" y="256" text-anchor="end">28 déc. 2026</text>
 <g id="legende">
-<rect class="c0" x="24" y="273" width="10" height="10"/><text x="40" y="283">Scoring de crédit</text>
-<rect class="c1" x="190.4" y="273" width="10" height="10"/><text x="206.4" y="283">Lootely</text>
-<rect class="c2" x="284.8" y="273" width="10" height="10"/><text x="300.8" y="283">Moteur de marché</text>
-<rect class="c3" x="444" y="273" width="10" height="10"/><text x="460" y="283">HyperTracker</text>
-<rect class="c4" x="574.4" y="273" width="10" height="10"/><text x="590.4" y="283">Outils</text>
-<rect class="c5" x="661.6" y="273" width="10" height="10"/><text x="677.6" y="283">École 42</text>
+<rect class="c0" x="24" y="272" width="12" height="12"/><text x="42" y="283">Scoring de crédit</text>
+<rect class="c1" x="219.6" y="272" width="12" height="12"/><text x="237.6" y="283">Lootely</text>
+<rect class="c2" x="327.2" y="272" width="12" height="12"/><text x="345.2" y="283">Moteur de marché</text>
+<rect class="c3" x="514" y="272" width="12" height="12"/><text x="532" y="283">HyperTracker</text>
+<rect class="c4" x="665.6" y="272" width="12" height="12"/><text x="683.6" y="283">Outils</text>
+<rect class="c5" x="764.4" y="272" width="12" height="12"/><text x="782.4" y="283">École 42</text>
 </g>
 </svg>

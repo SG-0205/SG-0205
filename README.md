@@ -36,8 +36,7 @@ Depuis le 23 décembre 2026, le relevé compte les commits de la branche princip
 
 La plupart de mes dépôts sont privés : le code appartient à des clients ou n’est pas encore publié. Le tracé compte tous les commits, privés compris, et cette page donne le détail technique que les dépôts ne montrent pas.
 
-**En ce moment.**
-<!-- releve:moment -->
+**En ce moment.** <!-- releve:moment -->
 23 jours de code sur les 30 derniers. Projets les plus actifs : Outils, Scoring de crédit.
 <!-- /releve:moment -->
 

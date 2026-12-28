@@ -61,21 +61,21 @@ export function dessinerTrace(jours: Jour[], o: { theme: Theme; debut: string; f
     reperes.push(`M${r(x(date))} ${BASE}v${janvier ? 12 : 5}`);
     // Trop près du bord droit, l'année chevaucherait la date de fin.
     if (janvier && x(date) < GAUCHE + ETENDUE - 140) {
-      annees.push(`<text x="${r(x(date) + 5)}" y="${BASE + 22}">${date.slice(0, 4)}</text>`);
+      annees.push(`<text x="${r(x(date) + 5)}" y="${BASE + 24}">${date.slice(0, 4)}</text>`);
     }
   }
 
   let xLegende = GAUCHE;
   const legende = ETIQUETTES.map((e, i) => {
     const element =
-      `<rect class="c${i}" x="${r(xLegende)}" y="273" width="10" height="10"/>` +
-      `<text x="${r(xLegende + 16)}" y="283">${echapper(NOMS[e])}</text>`;
-    xLegende += 16 + NOMS[e].length * 7.2 + 28;
+      `<rect class="c${i}" x="${r(xLegende)}" y="272" width="12" height="12"/>` +
+      `<text x="${r(xLegende + 18)}" y="283">${echapper(NOMS[e])}</text>`;
+    xLegende += 18 + NOMS[e].length * 8.8 + 28;
     return element;
   }).join('\n');
 
   const style = [
-    `text{font-size:13px;fill:${c.encre2}}`,
+    `text{font-size:16px;fill:${c.encre2}}`,
     ...ETIQUETTES.map((e, i) => `.c${i}{fill:${c.projets[e]}}`),
     '#semaines{display:none}',
     '.plume{transform-box:fill-box;transform-origin:0 0;animation:plume 1.6s cubic-bezier(.3,0,.2,1) both}',
@@ -98,7 +98,7 @@ export function dessinerTrace(jours: Jour[], o: { theme: Theme; debut: string; f
     `<path d="M${GAUCHE} ${BASE}h${ETENDUE}" stroke="${c.encre}" stroke-width="1.5"/>`,
     `<path d="${reperes.join('')}" stroke="${c.encre}" fill="none"/>`,
     annees.join('\n'),
-    `<text class="fin" x="${GAUCHE + ETENDUE}" y="${BASE + 22}" text-anchor="end">${dateCourte(o.fin)}</text>`,
+    `<text class="fin" x="${GAUCHE + ETENDUE}" y="${BASE + 24}" text-anchor="end">${dateCourte(o.fin)}</text>`,
     `<g id="legende">\n${legende}\n</g>`,
     '</svg>',
     '',

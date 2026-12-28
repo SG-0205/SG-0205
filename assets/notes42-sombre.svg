@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
 <title>Notes des projets et examens validés à 42</title>
 <style>
-text{font-size:13px;fill:#9AA5BF}
+text{font-size:16px;fill:#9AA5BF}
 .plein{fill:#E8ECF6}
 .contour{fill:none;stroke:#E8ECF6;stroke-width:1.5}
 .plus{fill:#FF8A1F}
@@ -52,8 +52,8 @@ text{font-size:13px;fill:#9AA5BF}
 <text x="470.51" y="220" dominant-baseline="hanging">2025</text>
 <text x="1004.7" y="220" dominant-baseline="hanging">2026</text>
 <g id="legende">
-<rect class="plein" x="72" y="238" width="10" height="10"/><text x="88" y="248">Projet</text>
-<rect class="contour" x="162.75" y="238.75" width="8.5" height="8.5"/><text x="178" y="248">Examen</text>
-<rect class="plus echantillon" x="262" y="238" width="10" height="10"/><text x="278" y="248">Au-dessus de 100</text>
+<rect class="plein" x="392" y="239" width="12" height="12"/><text x="410" y="250">Projet</text>
+<rect class="contour" x="492.75" y="239.75" width="10.5" height="10.5"/><text x="510" y="250">Examen</text>
+<rect class="plus echantillon" x="602" y="239" width="12" height="12"/><text x="620" y="250">Au-dessus de 100</text>
 </g>
 </svg>

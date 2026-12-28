@@ -53,13 +53,13 @@ export function dessinerNotes42(projets: Projet42[], theme: Theme): string {
     .join('\n');
 
   const legende = [
-    `<rect class="plein" x="${GAUCHE}" y="238" width="10" height="10"/><text x="${GAUCHE + 16}" y="248">Projet</text>`,
-    `<rect class="contour" x="${GAUCHE + 90.75}" y="238.75" width="8.5" height="8.5"/><text x="${GAUCHE + 106}" y="248">Examen</text>`,
-    `<rect class="plus echantillon" x="${GAUCHE + 190}" y="238" width="10" height="10"/><text x="${GAUCHE + 206}" y="248">Au-dessus de 100</text>`,
+    `<rect class="plein" x="${GAUCHE + 320}" y="239" width="12" height="12"/><text x="${GAUCHE + 338}" y="250">Projet</text>`,
+    `<rect class="contour" x="${GAUCHE + 420.75}" y="239.75" width="10.5" height="10.5"/><text x="${GAUCHE + 438}" y="250">Examen</text>`,
+    `<rect class="plus echantillon" x="${GAUCHE + 530}" y="239" width="12" height="12"/><text x="${GAUCHE + 548}" y="250">Au-dessus de 100</text>`,
   ].join('\n');
 
   const style = [
-    `text{font-size:13px;fill:${c.encre2}}`,
+    `text{font-size:16px;fill:${c.encre2}}`,
     `.plein{fill:${c.encre}}`,
     `.contour{fill:none;stroke:${c.encre};stroke-width:1.5}`,
     `.plus{fill:${c.trait}}`,
