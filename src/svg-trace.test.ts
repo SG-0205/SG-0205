@@ -75,3 +75,9 @@ test('le jour le plus chargé atteint la hauteur maximale de 180', () => {
   const hauteurs = [...s.matchAll(/<g class="j">(.*?)<\/g>/g)].map((m) => Number(/height="([\d.]+)"/.exec(m[1])![1]));
   assert.deepEqual(hauteurs, [180, 90]);
 });
+
+test('image figée au chargement : le tracé est entier (l’animation part après un court délai, sans état de départ imposé)', () => {
+  const regle = /\.plume\{[^}]*\}/.exec(svg)![0];
+  assert.match(regle, /animation:plume 1\.6s [^;}]* \.02s[;}]/);
+  assert.ok(!/both|backwards/.test(regle), regle);
+});

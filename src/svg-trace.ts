@@ -78,7 +78,8 @@ export function dessinerTrace(jours: Jour[], o: { theme: Theme; debut: string; f
     `text{font-size:16px;fill:${c.encre2}}`,
     ...ETIQUETTES.map((e, i) => `.c${i}{fill:${c.projets[e]}}`),
     '#semaines{display:none}',
-    '.plume{transform-box:fill-box;transform-origin:0 0;animation:plume 1.6s cubic-bezier(.3,0,.2,1) both}',
+    // Départ après 20 ms et sans état imposé avant : une image figée au chargement (capture, impression) montre le tracé entier.
+    '.plume{transform-box:fill-box;transform-origin:0 0;animation:plume 1.6s cubic-bezier(.3,0,.2,1) .02s}',
     '@keyframes plume{from{transform:scaleX(0)}to{transform:scaleX(1)}}',
     // Petit écran : les semaines remplacent les jours, le texte grossit, la légende passe au README.
     '@media (max-width: 600px){#jours,#legende,.fin{display:none}#semaines{display:inline}text{font-size:30px}}',
