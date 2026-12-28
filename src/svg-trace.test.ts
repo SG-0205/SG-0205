@@ -66,14 +66,15 @@ test('aucun jour : le cadre et la légende restent', () => {
   assert.ok(vide.includes(`>${NOMS.outils}<`) && vide.endsWith('</svg>\n'));
 });
 
-test('le jour le plus chargé atteint la hauteur maximale de 180', () => {
+test('hauteur logarithmique : le jour le plus chargé atteint 180, un jour d’un commit garde une hauteur lisible', () => {
   const s = dessinerTrace([{ date: '2024-09-10', outils: 4 }, { date: '2024-09-11', outils: 1 }], {
     theme: 'clair',
     debut: '2024-09-02',
     fin: '2024-09-30',
   });
   const hauteurs = [...s.matchAll(/<g class="j">(.*?)<\/g>/g)].map((m) => Number(/height="([\d.]+)"/.exec(m[1])![1]));
-  assert.deepEqual(hauteurs, [180, 90]);
+  // 180 × ln(1 + 1) / ln(1 + 4)
+  assert.deepEqual(hauteurs, [180, 77.52]);
 });
 
 test('image figée au chargement : le tracé est entier (l’animation part après un court délai, sans état de départ imposé)', () => {

@@ -42,6 +42,7 @@ export function tableauChiffres(b: Bilan): string {
     '',
     `Journée la plus chargée : ${enFrancais(b.record.date)}, ${nombre(b.record.commits)} commits.`,
     'Depuis le 23 décembre 2026, le relevé compte les commits de la branche principale de chaque dépôt, hors commits de fusion.',
+    'La hauteur d’un trait suit le logarithme du nombre de commits du jour.',
   ].join('\n');
 }
 

@@ -64,6 +64,7 @@ test('tableauChiffres : projets par commits décroissants, record et règle de c
   const fin = lignes.slice(8).join('\n');
   assert.ok(fin.includes('Journée la plus chargée : 17 décembre 2026, 122 commits.'));
   assert.ok(fin.includes('Depuis le 23 décembre 2026, le relevé compte les commits de la branche principale de chaque dépôt, hors commits de fusion.'));
+  assert.ok(fin.includes('La hauteur d’un trait suit le logarithme du nombre de commits du jour.'));
 });
 
 test('tableauNotes42 : une ligne par entrée, lien quand le dépôt est public', () => {

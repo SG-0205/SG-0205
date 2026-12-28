@@ -1,5 +1,5 @@
 /*
-  Le tracé d'activité : un trait par jour de code, empilé par projet, hauteur en racine carrée
+  Le tracé d'activité : un trait par jour de code, empilé par projet, hauteur en logarithme
   du nombre de commits. Sous 600 px de large, les jours laissent place aux semaines.
 */
 import { ETIQUETTES, parSemaine, total, type Jour } from './activite.ts';
@@ -28,7 +28,8 @@ function traits(entrees: Jour[], classe: string, x: (date: string) => number, la
   return entrees
     .map((entree) => {
       const n = total(entree);
-      const hauteur = (HAUT_MAX * Math.sqrt(n)) / Math.sqrt(maximum);
+      // Échelle logarithmique : une journée de 300 commits n'écrase pas deux ans de journées à 3.
+      const hauteur = (HAUT_MAX * Math.log1p(n)) / Math.log1p(maximum);
       let y = BASE;
       const segments = ETIQUETTES.map((e, i) => {
         const part = entree[e] ?? 0;

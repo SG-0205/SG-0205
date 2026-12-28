@@ -30,6 +30,7 @@ Vous cherchez : [une application métier](#applications-métier) · [du C++ et d
 
 Journée la plus chargée : 27 décembre 2026, 340 commits.
 Depuis le 23 décembre 2026, le relevé compte les commits de la branche principale de chaque dépôt, hors commits de fusion.
+La hauteur d’un trait suit le logarithme du nombre de commits du jour.
 <!-- /releve:chiffres -->
 
 </details>
