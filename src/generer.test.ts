@@ -146,3 +146,21 @@ test('en ligne de commande, sans réseau : une ligne de bilan, sans nom de dép�
   const sortie = execFileSync(process.execPath, [join(depot, 'src/generer.ts')], { cwd: racine, encoding: 'utf8' });
   assert.equal(sortie, 'Relevé : 297 jours de code, 1\u202f104 commits.\n');
 });
+
+test('relevé GitHub en recul (jeton qui ne voit plus tout) : refusé, aucun fichier modifié', async () => {
+  const racine = preparer();
+  await generer({ racine, aujourdHui: '2026-12-27', github: github(DEUX_COMMITS) });
+  const avant = empreinte(racine);
+  await assert.rejects(
+    generer({ racine, aujourdHui: '2026-12-28', github: github([DEUX_COMMITS[0]]) }),
+    /Relevé GitHub en recul : 1 commit au lieu de 2/,
+  );
+  assert.equal(empreinte(racine), avant);
+});
+
+test('relevé GitHub en recul accepté sur demande explicite', async () => {
+  const racine = preparer();
+  await generer({ racine, aujourdHui: '2026-12-27', github: github(DEUX_COMMITS) });
+  await generer({ racine, aujourdHui: '2026-12-28', github: { ...github([DEUX_COMMITS[0]]), accepterRecul: true } });
+  assert.deepEqual(JSON.parse(lire(racine, 'data/github.json')), [{ date: '2026-12-24', outils: 1 }]);
+});

@@ -5,11 +5,12 @@
 
     node src/generer.ts            sans réseau, à partir des fichiers de data/
     node src/generer.ts --github   relève d'abord les commits (JETON_RELEVE, TABLE_PROJETS)
+    … --github --accepter-recul    accepte un relevé qui compte moins de commits que le précédent
 */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { DEBUT, FIN_SOCLE, bilan, fusionner, recents, type Jour } from './activite.ts';
+import { DEBUT, FIN_SOCLE, bilan, fusionner, recents, total, type Jour } from './activite.ts';
 import { ajouterJours, ecartEnJours, jourDeParis, nombre } from './dates.ts';
 import { lireTable, type Table } from './etiquettes.ts';
 import { releverGithub, type Requete } from './github.ts';
@@ -49,14 +50,24 @@ function lireDonnees(racine: string) {
 export async function generer(o: {
   racine: string;
   aujourdHui: string;
-  github?: { jeton: string; login: string; table: Table; requete?: Requete };
+  github?: { jeton: string; login: string; table: Table; requete?: Requete; accepterRecul?: boolean };
 }): Promise<string[]> {
   const donnees = lireDonnees(o.racine);
   const readme = readFileSync(join(o.racine, 'README.md'), 'utf8');
   let { github, releve } = donnees;
 
   if (o.github) {
-    const nouveau = await releverGithub({ ...o.github, depuis: ajouterJours(FIN_SOCLE, 1) });
+    const { accepterRecul, ...acces } = o.github;
+    const nouveau = await releverGithub({ ...acces, depuis: ajouterJours(FIN_SOCLE, 1) });
+    // Un jeton qui ne voit plus tous les dépôts rendrait un relevé amputé : on refuse plutôt que d'effacer le tracé.
+    const commits = (liste: Jour[]) => liste.reduce((somme, j) => somme + total(j), 0);
+    if (!accepterRecul && commits(nouveau) < commits(github)) {
+      const n = commits(nouveau);
+      throw new Error(
+        `Relevé GitHub en recul : ${n} commit${n > 1 ? 's' : ''} au lieu de ${commits(github)}. ` +
+          'Le jeton voit-il encore tous les dépôts ? Pour accepter ce relevé : --accepter-recul',
+      );
+    }
     const change = ecrireJours(nouveau) !== ecrireJours(github);
     // Une nuit sans changement ne déplace pas la date : pas de commit pour rien.
     if (change || ecartEnJours(releve.github, o.aujourdHui) >= AGE_MAX_DU_RELEVE) {
@@ -108,7 +119,7 @@ export function ligneDeBilan(racine: string): string {
 async function principal(): Promise<void> {
   const racine = process.cwd();
   const aujourdHui = jourDeParis(new Date().toISOString());
-  let github: { jeton: string; login: string; table: Table } | undefined;
+  let github: { jeton: string; login: string; table: Table; accepterRecul: boolean } | undefined;
   if (process.argv.includes('--github')) {
     const jeton = process.env.JETON_RELEVE;
     if (!jeton?.trim()) throw new Error('JETON_RELEVE absent');
@@ -116,6 +127,7 @@ async function principal(): Promise<void> {
       jeton: jeton.trim(),
       login: process.env.GITHUB_REPOSITORY_OWNER || 'SG-0205',
       table: lireTable(process.env.TABLE_PROJETS),
+      accepterRecul: process.argv.includes('--accepter-recul'),
     };
   }
   await generer({ racine, aujourdHui, github });

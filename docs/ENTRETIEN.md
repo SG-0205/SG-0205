@@ -104,6 +104,7 @@ quand il échoue, les graphiques de la veille restent, et la date affichée dit 
 |---|---|---|
 | `GitHub a répondu 401` | jeton expiré ou révoqué | renouveler le jeton |
 | `GitHub a répondu 403` | jeton sans les bons droits, ou quota dépassé | vérifier les droits, relancer plus tard |
+| `Relevé GitHub en recul` | le relevé compte moins de commits que le précédent : jeton qui ne voit plus tous les dépôts, dépôt supprimé ou historique réécrit | vérifier le jeton ; si le recul est voulu, lancer en local `node src/generer.ts --github --accepter-recul`, puis commiter |
 | `TABLE_PROJETS absente` ou `illisible` | secret manquant ou JSON invalide | reposer le secret |
 | `Repère releve:NOM absent ou en double` | un repère du README a été effacé ou copié | le remettre |
 | un test échoue | une modification à la main enfreint une règle du README | lire le nom du test |
