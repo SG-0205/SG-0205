@@ -12,7 +12,7 @@ Vous cherchez : [une application métier](#applications-métier) · [du C++ et d
 </picture>
 
 <!-- releve:trace -->
-303 jours de code depuis septembre 2024, 1 899 commits. Relevé du 29 décembre 2026. Moteur de marché : relevé du 28 décembre 2026.
+305 jours de code depuis septembre 2024, 2 052 commits. Relevé du 30 décembre 2026. Moteur de marché : relevé du 28 décembre 2026.
 <!-- /releve:trace -->
 
 <details>
@@ -21,12 +21,12 @@ Vous cherchez : [une application métier](#applications-métier) · [du C++ et d
 <!-- releve:chiffres -->
 | Projet | Jours | Commits |
 |---|---:|---:|
-| Outils | 9 | 635 |
-| Scoring de crédit | 28 | 594 |
+| Outils | 10 | 637 |
+| Scoring de crédit | 30 | 630 |
 | Moteur de marché | 226 | 494 |
+| Lootely | 22 | 150 |
 | École 42 | 41 | 94 |
 | HyperTracker | 4 | 47 |
-| Lootely | 20 | 35 |
 
 Journée la plus chargée : 27 décembre 2026, 384 commits.
 Depuis le 23 décembre 2026, le relevé compte les commits de la branche principale de chaque dépôt, hors commits de fusion.
@@ -38,7 +38,7 @@ La hauteur d’un trait suit le logarithme du nombre de commits du jour.
 La plupart de mes dépôts sont privés : le code appartient à des clients ou n’est pas encore publié. Le tracé compte tous les commits, privés compris, et cette page donne le détail technique que les dépôts ne montrent pas.
 
 **En ce moment.** <!-- releve:moment -->
-23 jours de code sur les 30 derniers. Projets les plus actifs : Outils, Scoring de crédit.
+25 jours de code sur les 30 derniers. Projets les plus actifs : Outils, Scoring de crédit.
 <!-- /releve:moment -->
 
 ## Applications métier
